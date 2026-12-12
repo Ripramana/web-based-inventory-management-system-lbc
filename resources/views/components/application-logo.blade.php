@@ -1,0 +1,1 @@
+<img src="{{ asset('images/logo_luna_biru.svg') }}" {{ $attributes->merge(['class' => 'h-20 w-auto']) }} alt="Logo Luna Beach Club">
